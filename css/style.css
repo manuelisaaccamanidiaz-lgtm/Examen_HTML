@@ -61,6 +61,29 @@ img {
     /* Space for bottom nav */
 }
 
+/* ===== GLOBAL HERO FIXED UTILITY ===== */
+/* Applies to any section that should remain pinned at the top of the viewport */
+/* height can be overridden via custom properties on the element */
+.hero-fixed {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: var(--hero-height, 55vh);
+    min-height: var(--hero-min-height, 400px);
+    background-color: var(--bg-secondary);
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+    overflow: hidden;
+    z-index: 5;
+}
+
+/* Ensures content following a fixed hero is pushed down so it isn't hidden */
+/* uses the same variable value so the offset matches the fixed height */
+.content-below-hero {
+    margin-top: var(--hero-height, 55vh);
+}
+
 /* ===== HOME PAGE ===== */
 
 /* Header */
@@ -416,7 +439,7 @@ img {
     }
 
     :root {
-        --padding-x: 32px;
+        padding: 32px;
     }
 }
 
