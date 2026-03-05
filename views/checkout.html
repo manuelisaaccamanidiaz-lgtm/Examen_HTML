@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Checkout - ChicCraze">
+    <title>Checkout - ChicCraze</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Encode+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/checkout.css">
+</head>
+
+<body class="checkout-page">
+    <div class="app-container">
+        <!-- Header / Nav -->
+        <header class="checkout-header">
+            <a href="../index.html" class="icon-btn" aria-label="Volver">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+            </a>
+            <h1 class="page-title">Checkout</h1>
+
+            <!-- Menú Hamburguesa CSS puro aportado por el usuario -->
+            <nav class="css-hamburger">
+                <input type="checkbox" id="burger-checkbox">
+                <div class="hamburger-lines">
+                    <span class="line line1"></span>
+                    <span class="line line2"></span>
+                    <span class="line line3"></span>
+                </div>
+                <div class="menu-overlay"></div>
+                <ul class="menu-items">
+                    <li class="menu-logo">ChicCraze</li>
+                    <li><a href="../index.html">🏠 Home</a></li>
+                    <li><a href="../index.html">🛍️ Category</a></li>
+                    <li><a href="checkout.html">🛒 Checkout</a></li>
+                    <li><a href="#">♡ Wishlist</a></li>
+                    <li><a href="#">📍 Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Cart Items -->
+        <section class="cart-items">
+            <!-- Item 1 -->
+            <div class="cart-card">
+                <div class="cart-img-wrapper">
+                    <img src="../storage/img/product1.png" alt="Modern light clothes">
+                </div>
+                <div class="cart-details">
+                    <h3 class="cart-name">Modern light clothes</h3>
+                    <p class="cart-type">Dress modern</p>
+                    <p class="cart-price">$212.99</p>
+                </div>
+                <div class="cart-actions">
+                    <button class="kebab-menu">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <circle cx="12" cy="5" r="2"></circle>
+                            <circle cx="12" cy="12" r="2"></circle>
+                            <circle cx="12" cy="19" r="2"></circle>
+                        </svg>
+                    </button>
+                    <div class="qty-control">
+                        <button class="qty-btn">−</button>
+                        <span class="qty-val">4</span>
+                        <button class="qty-btn">+</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="cart-card">
+                <div class="cart-img-wrapper">
+                    <img src="../storage/img/product2.png" alt="Modern light clothes">
+                </div>
+                <div class="cart-details">
+                    <h3 class="cart-name">Light Dress Bless</h3>
+                    <p class="cart-type">Dress modern</p>
+                    <p class="cart-price">$162.99</p>
+                </div>
+                <div class="cart-actions">
+                    <button class="kebab-menu">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <circle cx="12" cy="5" r="2"></circle>
+                            <circle cx="12" cy="12" r="2"></circle>
+                            <circle cx="12" cy="19" r="2"></circle>
+                        </svg>
+                    </button>
+                    <div class="qty-control">
+                        <button class="qty-btn">−</button>
+                        <span class="qty-val">1</span>
+                        <button class="qty-btn">+</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Shipping / Payment Information -->
+        <section class="shipping-info">
+            <h2 class="section-title">Shipping Information</h2>
+
+            <div class="payment-selector">
+                <div class="visa-badge">VISA</div>
+                <span class="card-num">**** **** **** 2143</span>
+                <svg class="chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+            </div>
+
+            <div class="payment-tabs">
+                <div class="pay-tab active">
+                    <input type="radio" name="pay-method" id="credit" checked>
+                    <label for="credit">Credit Card</label>
+                </div>
+                <div class="pay-tab">
+                    <input type="radio" name="pay-method" id="debit">
+                    <label for="debit">Debit Card</label>
+                </div>
+            </div>
+
+            <div class="summary-list">
+                <div class="summary-row">
+                    <span>Total (5 items)</span>
+                    <span class="bold-val">$1,014.95</span>
+                </div>
+                <div class="summary-row">
+                    <span>Shipping Fee</span>
+                    <span class="bold-val">$0.00</span>
+                </div>
+                <div class="summary-row">
+                    <span>Discount</span>
+                    <span class="bold-val">$0.00</span>
+                </div>
+                <div class="divider"></div>
+                <div class="summary-row total-row">
+                    <span>Sub Total</span>
+                    <span>$1,014.95</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bottom Action -->
+        <div class="checkout-bar">
+            <!-- The label triggers the input checkbox logically in HTML, mimicking modal behavior -->
+            <label class="btn-dark" for="modal-toggle">Pay</label>
+        </div>
+
+        <!-- Success Modal via CSS (Checkbox hack) -->
+        <input type="checkbox" id="modal-toggle" class="modal-toggle">
+        <div class="modal-bg">
+            <div class="modal-card">
+                <div class="check-icon">✓</div>
+                <h3>Payment Success!</h3>
+                <p>Your order has been placed successfully.</p>
+                <label class="btn-dark" for="modal-toggle"
+                    style="margin-top:20px; text-transform:uppercase;">Close</label>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
