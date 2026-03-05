@@ -4,7 +4,10 @@
 }
 
 .detail-hero {
-    position: relative;
+    /* keep the hero image always visible at top */
+    position: fixed;
+    top: 0;
+    left: 0;
     width: 100%;
     height: 55vh;
     /* Takes up top half of screen to match Figma */
@@ -13,6 +16,7 @@
     border-bottom-left-radius: 40px;
     border-bottom-right-radius: 40px;
     overflow: hidden;
+    z-index: 5;
 }
 
 .detail-nav {
@@ -52,6 +56,8 @@
 
 /* Info Section */
 .detail-info {
+    /* push the information section below the fixed hero */
+    margin-top: 55vh;
     padding: 24px var(--padding-x) 120px;
     background-color: var(--bg-primary);
 }
