@@ -1,6 +1,6 @@
-# 🛍️ ChicCraze — Mobile eCommerce Clothing Store
+# 🛍️ Mobile eCommerce Clothing Store
 
-ChicCraze es una aplicación web de comercio electrónico de moda, diseñada con una interfaz mobile-first, limpia e intuitiva. El proyecto reduce la fricción del proceso de compra con una UI clara, jerarquías visuales bien definidas y una ruta directa hacia el checkout, todo desarrollado con HTML y CSS nativo.
+Esta es una aplicación web de comercio electrónico de moda, diseñada con una interfaz mobile-first, limpia e intuitiva. El proyecto reduce la fricción del proceso de compra con una UI clara, jerarquías visuales bien definidas y una ruta directa hacia el checkout, todo desarrollado con HTML y CSS nativo.
 
 ---
 
@@ -167,7 +167,7 @@ index.html
 
 ## 👤 Autor
 
-**Andres Guerra**
+**Andres Guerra** y **Manuel Isaac Camani Diaz**
 Proyecto desarrollado como parte de un ejercicio de diseño y desarrollo frontend mobile-first.
 
 ---
