@@ -32,7 +32,6 @@
     transition: background 0.2s;
 }
 
-/* User's CSS-only Hamburger Menu */
 .css-hamburger input[type="checkbox"],
 .css-hamburger .hamburger-lines {
     display: none;
@@ -52,6 +51,24 @@
     z-index: 105;
     opacity: 0;
     cursor: pointer;
+}
+
+
+.css-hamburger input[type="checkbox"]:checked ~ .menu-items::before {
+    content: '\2715';
+    position: fixed;
+    top: 28px;
+    right: 28px;
+    width: 36px;
+    height: 36px;
+    z-index: 110;
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: var(--color-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
 }
 
 .css-hamburger .hamburger-lines {
@@ -79,10 +96,20 @@
 .hamburger-lines .line2 {
     transition: transform 0.2s ease-in-out;
 }
-
 .hamburger-lines .line3 {
     transform-origin: 0% 100%;
     transition: transform 0.3s ease-in-out;
+}
+
+.css-hamburger input[type="checkbox"]:checked {
+    position: fixed;
+    top: 16px;
+    right: 16px;
+    width: 52px;
+    height: 52px;
+    left: auto;
+    z-index: 115;
+    cursor: pointer;
 }
 
 .css-hamburger .menu-items {
