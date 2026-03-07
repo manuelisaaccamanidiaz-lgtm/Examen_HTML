@@ -252,25 +252,26 @@ img {
     border-color: var(--color-dark);
 }
 
-/* Product Grid */
+/* Product Grid — Masonry/Staggered effect */
 .product-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 20px 16px;
+    gap: 16px 12px;
     padding: 0 var(--padding-x) 24px;
+    align-items: start; /* clave para que las tarjetas no se estiren */
 }
 
 @media (min-width: 768px) {
     .product-grid {
         grid-template-columns: repeat(3, 1fr);
-        gap: 24px 16px;
+        gap: 20px 14px;
     }
 }
 
 @media (min-width: 1024px) {
     .product-grid {
         grid-template-columns: repeat(4, 1fr);
-        gap: 24px 20px;
+        gap: 20px 16px;
     }
 }
 
@@ -287,17 +288,39 @@ img {
 .img-wrapper {
     position: relative;
     width: 100%;
-    aspect-ratio: 3/4;
     border-radius: 16px;
     background-color: var(--bg-secondary);
     overflow: hidden;
-    margin-bottom: 12px;
+    margin-bottom: 10px;
 }
 
 .img-wrapper img {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    display: block;
+}
+
+/* Alturas variables por posición — efecto staggered (invertido) */
+.product-card:nth-child(1) .img-wrapper { aspect-ratio: 3/3.2; }
+.product-card:nth-child(2) .img-wrapper { aspect-ratio: 3/4.5; }
+.product-card:nth-child(3) .img-wrapper { aspect-ratio: 3/4.2; }
+.product-card:nth-child(4) .img-wrapper { aspect-ratio: 3/3.0; }
+
+/* Tablet: 3 columnas */
+@media (min-width: 768px) {
+    .product-card:nth-child(1) .img-wrapper { aspect-ratio: 3/3.4; }
+    .product-card:nth-child(2) .img-wrapper { aspect-ratio: 3/4.8; }
+    .product-card:nth-child(3) .img-wrapper { aspect-ratio: 3/3.6; }
+    .product-card:nth-child(4) .img-wrapper { aspect-ratio: 3/4.2; }
+}
+
+/* Desktop: 4 columnas, patrón: short - tall - medium-short - very tall */
+@media (min-width: 1024px) {
+    .product-card:nth-child(1) .img-wrapper { aspect-ratio: 3/3.2; }
+    .product-card:nth-child(2) .img-wrapper { aspect-ratio: 3/5.0; }
+    .product-card:nth-child(3) .img-wrapper { aspect-ratio: 3/4.0; }
+    .product-card:nth-child(4) .img-wrapper { aspect-ratio: 3/4.6; }
 }
 
 .wishlist-btn {
